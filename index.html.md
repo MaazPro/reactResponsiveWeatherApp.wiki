@@ -1,4 +1,4 @@
-* `<!DOCTYPE html>`: This declaration specifies that the document is an HTML5 document.
+* Line 1: This declaration specifies that the document is an HTML5 document.
 
 * `<html lang="en">`: The opening tag for the HTML document, indicating that the document is in English ("en").
 
