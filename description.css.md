@@ -42,39 +42,39 @@
 * Line :
 ```css
 1 .section__descriptions{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2.5rem;
-}
+2    display: grid;
+3    grid-template-columns: repeat(3, 1fr);
+4    gap: 2.5rem;
+5 }
 
-.card{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
-    background-color: var(--section-overlay);
+7 .card{
+8    display: flex;
+9    flex-direction: column;
+10    align-items: center;
+11    justify-content: space-between;
+12    background-color: var(--section-overlay);
 
-    padding: 1rem;
-    border-radius: 0.4rem;
-}
+14    padding: 1rem;
+15    border-radius: 0.4rem;
+16 }
 
-.description__card-icon{
-    width: 100%;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 5px;
-    margin-bottom: 12px;
-}
+18 .description__card-icon{
+19    width: 100%;
+20    display: flex;
+21    flex-direction: row;
+22    align-items: center;
+23    justify-content: center;
+24    gap: 5px;
+25    margin-bottom: 12px;
+26 }
 
-.description__card-icon>small{
-    text-transform: capitalize;
-}
+28 .description__card-icon>small{
+29    text-transform: capitalize;
+30 }
 
-@media screen and (max-width: 1024px){
-    .section__descriptions{
-        grid-template-columns: 1fr 1fr;
-    }
-}
+32 @media screen and (max-width: 1024px){
+33    .section__descriptions{
+34        grid-template-columns: 1fr 1fr;
+35  }
+36 }
 ```
