@@ -1,5 +1,4 @@
-```
-<!DOCTYPE html>: This declaration specifies that the document is an HTML5 document.
+`<!DOCTYPE html>: This declaration specifies that the document is an HTML5 document.
 
 <html lang="en">: The opening tag for the HTML document, indicating that the document is in English ("en").
 
@@ -21,5 +20,4 @@
 
 <noscript>You need to enable JavaScript to run this app.</noscript>: This is a message that appears if JavaScript is disabled in the user's browser. It informs the user that JavaScript must be enabled to use the React app.
 
-<div id="root"></div>: This empty <div> element with the ID "root" is where the React application will be mounted. React will render its components into this <div>.
-```
+<div id="root"></div>: This empty <div> element with the ID "root" is where the React application will be mounted. React will render its components into this <div>.`
