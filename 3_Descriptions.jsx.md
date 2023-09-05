@@ -1,8 +1,8 @@
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 1: This line imports the React library, which is necessary for building React components and applications.
+* Line 2: This line imports a CSS file named "description.css" to apply styles to the React components defined in the current file.
+* Line 3: These lines import specific icons (arrow-up, arrow-down, and wind) from the "react-icons/fa" library. These icons are later used as components within the React application.
+* Line 4: This line imports the "BiHappy" icon from the "react-icons/bi" library. It is used as a component in the React application.
+* Line 5: These lines import specific icons (compress and outline water drop) from the "react-icons/md" library. These icons are imported as components for use in the React application.
 * Line :
 * Line :
 * Line :
