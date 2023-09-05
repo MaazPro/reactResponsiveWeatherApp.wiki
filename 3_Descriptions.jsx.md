@@ -133,13 +133,6 @@ const Descriptions = ({weather}, units) => {
     ];
   return (
     <div className='section section__descriptions'>
-        {/* <div className='card'>
-            <div className='description__card-icon'>
-                <FaArrowDown />
-                <small>min</small>
-            </div>
-            <h2>32 °C</h2>
-        </div> */}
         {
             cards.map(({id, icon, title, data, unit})=>(
                 <div key={id} className='card'>
@@ -153,6 +146,5 @@ const Descriptions = ({weather}, units) => {
     </div>
   )
 }
-
 export default Descriptions
 ```
