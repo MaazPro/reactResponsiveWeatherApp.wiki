@@ -3,77 +3,18 @@
 * Line 3: These lines import specific icons (arrow-up, arrow-down, and wind) from the "react-icons/fa" library. These icons are later used as components within the React application.
 * Line 4: This line imports the "BiHappy" icon from the "react-icons/bi" library. It is used as a component in the React application.
 * Line 5: These lines import specific icons (compress and outline water drop) from the "react-icons/md" library. These icons are imported as components for use in the React application.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 7: This line defines a JavaScript function named Descriptions that takes two arguments, weather (an object) and units (a string).
+* Line 8:This line declares a constant variable tempUnit that stores either '°C' or '°F' based on the condition. If the units parameter is 'metric', it assigns '°C' to tempUnit; otherwise, it assigns '°F'.
+* Line 9: This line declares a constant variable windUnit that stores either 'm/s' or 'm/h' based on the condition. If the units parameter is 'metric', it assigns 'm/s' to windUnit; otherwise, it assigns 'm/h'.
+* Line 10: Initiates an array that contains 6 objects. 
+* Line 11-17: These lines define an object with properties representing weather data, including an ID, an arrow-down icon, a title "min," the formatted minimum temperature value, and the temperature unit.
+* Line 18-24: These lines define another object with properties representing weather data, including an ID, an arrow-up icon, a title "max," the formatted maximum temperature value, and the temperature unit.
+* Line 25 - 31: These lines define an object with properties representing weather data, including an ID, a happy face icon, a title "feels like," the formatted "feels like" temperature value, and the temperature unit.
+* Line 32-38: These lines define an object with properties representing weather data, including an ID, a compress icon, a title "pressure," the raw pressure value from the weather data, and the pressure unit "hPa" (hectopascal).
+* Line 39 - 45: These lines define an object with properties representing weather data, including an ID, a water drop icon, a title "feels like," the humidity percentage value from the weather data, and the unit "%" (percent).
+* Line 46 - 52: These lines define an object with properties representing weather data, including an ID, a wind icon, a title "wind speed," the formatted wind speed value, and the appropriate wind unit (either "m/s" or "m/h") based on the windUnit variable.
+* Line 54-68: These lines returns a JSX component that maps over an array of cards and generates a set of description cards with icons, titles, data, and units, rendering them within a container with the class section__descriptions.
+* Line 69: This line exports the Descriptions component as the default export of the module, making it available for use in other parts of the application.
 
 ```javascript
 1 import React from 'react'
