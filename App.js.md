@@ -16,7 +16,7 @@
 
 * Line 23-30: The handleUnitsClicked function is defined to toggle between Celsius (°C) and Fahrenheit (°F) when the user clicks a button for unit conversion.
 
-* Line :
+* Line 32-36: The enterKeyPressed function is used to update the city state when the user presses the Enter key after entering a city name in an input field. 
 
 * Line :
 
