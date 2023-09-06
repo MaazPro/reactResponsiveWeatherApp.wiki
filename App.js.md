@@ -1,0 +1,72 @@
+```javascript
+1 import { useEffect, useState } from 'react';
+2 import coldBg from './assets/coldWeather.jpg'
+3 import hotBg from './assets/sunnyWeather.jpg'
+4 import Descriptions from './components/Descriptions';
+5 import { getFormattedWeatherData } from './weatherService';
+6 function App() {
+7  const [city, setCity] =useState("Paris");
+8  const [weather, setWeather] =useState(null);
+9  const [units, setUnits] = useState("metric");
+10  const [bg, setBg] = useState(coldBg)
+11  useEffect(()=>{
+12    const fetchWeatherData = async ()=> {
+13      const data = await getFormattedWeatherData(city, units);
+14      setWeather(data);
+
+16      const threshold = units === "metrics" ?20 : 60;
+17      if(data.temp <= threshold) setBg(coldBg)
+18      else setBg(hotBg);
+19    };
+
+21    fetchWeatherData();
+22  },[units,city])
+23  const handleUnitsClicked = (e)=>{
+24    const button = e.currentTarget;
+25    const currentUnit = button.innerText.slice(1);
+    
+27    const isCelsius = currentUnit === "C";
+28    button.innerText = isCelsius ? "°F" : "°C";
+29    setUnits(isCelsius ? "metric" : "imperial");
+30  };
+
+32  const enterKeyPressed = (e)=>{
+33    if(e.keyCode === 13){
+34      setCity(e.currentTarget.value);
+35      e.currentTarget.blur();
+36    }
+37  }
+38  return (
+39    <div className="App" style={{backgroundImage: `url(${bg})`}}>
+40      <div className='overlay'>
+41        {
+42          weather && (
+43            <div className='container'>
+44          <div className='section section__inputs'>
+45            <input onKeyDown={enterKeyPressed} type='text' placeholder='Enter city...' />
+46            <button onClick={(e)=> handleUnitsClicked(e)}>°F</button>
+47          </div>
+          
+48          <div className='section section__temperature'>
+49              <div className='icon'></div>
+50              <h3>{`${weather.name}, ${weather.country}`}</h3>
+51              <img src={weather.iconURL} alt='Weather icon'/>
+52              <h3>{weather.description}</h3>
+53            <div className='temperature'>
+54              <h1>{`${weather.temp.toFixed()}°${
+55                units=== "metric" ? "C" : "F"
+56              }`}</h1>
+57            </div>
+58          </div>
+59          {/* bottom description */}
+60          <Descriptions weather={weather} units={units} />
+61        </div>
+62          )
+63        }
+64      </div>      
+65    </div>
+66  );
+67 }
+68 export default App;
+
+```
