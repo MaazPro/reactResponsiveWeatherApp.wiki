@@ -18,49 +18,21 @@
 
 * Line 32-36: The enterKeyPressed function is used to update the city state when the user presses the Enter key after entering a city name in an input field. 
 
-* Line :
+* Line 38: Returns a JSX structure, which represents the UI of the `App()`component.
 
-* Line :
+* Line 39: The outer div has the class name "App" and sets its background image dynamically based on the bg state.
 
-* Line :
+* Line 40: Inside the `App` div, there's another div with the class `overlay`, used for styling purposes.
 
-* Line :
+* Line 42: It conditionally renders content based on the weather state. If weather is truthy (not null), it displays the content within a container.
 
-* Line :
+* Line 44-47: Inside the "section__inputs" div, there's an input field for entering a city name and a button to toggle between Celsius and Fahrenheit.
 
-* Line :
+* Line 48-58: In the "section__temperature" div, it displays the city name, weather icon, description, and temperature. The temperature value is formatted based on the selected unit.
 
-* Line :
+* Line 60:  It includes the Descriptions component and passes the weather and units props to it.
 
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
-
-* Line :
+* Line 68: It exports the App page.
 
 ```javascript
 1 import { useEffect, useState } from 'react';
