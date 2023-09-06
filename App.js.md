@@ -4,17 +4,17 @@
 
 * Line 4:  This line imports the Descriptions component from the ./components/Descriptions module, allowing you to use it in your code. 
 
-* Line 5: This line imports a function named getFormattedWeatherData from the ./weatherService module, which is likely used to format weather data for display in your component.
+* Line 5: This line imports a function named `getFormattedWeatherData` from the `./weatherService` module, which is used to format weather data for display in the component.
 
-* Line :
+* Line 6-10: This code defines a React functional component named App. Inside the component, it initializes several state variables using the useState hook, including city, weather, units, and bg.
 
-* Line :
+* Line 11-14: It utilizes the useEffect hook to fetch weather data and set the background image based on the selected city and temperature unit (units) when the component mounts and whenever units or city changes. Inside the useEffect, it defines an asynchronous function fetchWeatherData that fetches weather data using the getFormattedWeatherData function and updates the weather state with the fetched data.
 
-* Line :
+* Line 16-18: It sets the background image (bg) based on the temperature threshold (20°C for metric, 60°F for imperial units) to either coldBg or hotBg.
 
-* Line :
+* Line 21: Calls the `fetchWeatherData()`.
 
-* Line :
+* Line 23-30: The handleUnitsClicked function is defined to toggle between Celsius (°C) and Fahrenheit (°F) when the user clicks a button for unit conversion.
 
 * Line :
 
