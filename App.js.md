@@ -1,10 +1,10 @@
-* Line 1:
+* Line 1: This line imports the useEffect and useState hooks from the React library, allowing you to manage state and side effects in functional components.
 
-* Line :
+* Line 2-3: These lines import images (coldWeather.jpg and sunnyWeather.jpg) as variables, which can be used as background images in your React component. 
 
-* Line :
+* Line 4:  This line imports the Descriptions component from the ./components/Descriptions module, allowing you to use it in your code. 
 
-* Line :
+* Line 5: This line imports a function named getFormattedWeatherData from the ./weatherService module, which is likely used to format weather data for display in your component.
 
 * Line :
 
