@@ -7,15 +7,14 @@
   - The first .then() converts the response to JSON format.
   - The second .then() returns the JSON data.
   - The function is marked as async, indicating it returns a promise, and it likely returns the fetched weather data.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 11: This is an object de-structuring statement that extracts properties from the `data` object.
+* Line 12:  This extracts the `weather` property from the `data` object. It likely contains information about the current weather conditions.
+* Line 13: This extracts the main property from the data object. It contains information related to temperature, pressure, and humidity. `temp`, `feels_like`, `temp_min`, `temp_max`, `pressure`, `humidity`. These properties are further de-structured from the main property. They represent specific weather-related data, such as current temperature, feels-like temperature, minimum and maximum temperatures, atmospheric pressure, and humidity.
+* Line 14: This extracts the `wind` property from the `data` object. It contains information about wind-related data. `speed` property is further de-structured from the wind property, representing the wind speed.
+* Line 15-16: This property is further de-structured from the `sys` property, representing the country associated with the weather data. 
+* Line 17:`name` extracts the name property from the `data` object.
+* Line 18: This code de-structures the `description` and `icon` properties from the first element of an array called `weather`, allowing easy access to weather-related information.
+* Line 20: Returns the de-structured properties of the `data` object. 
 * Line :
 * Line :
 * Line :
