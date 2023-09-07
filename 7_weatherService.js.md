@@ -15,49 +15,18 @@
 * Line 17:`name` extracts the name property from the `data` object.
 * Line 18: This code de-structures the `description` and `icon` properties from the first element of an array called `weather`, allowing easy access to weather-related information.
 * Line 20: Returns the de-structured properties of the `data` object. 
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 21: `description` property of the weather object.
+* Line 22: This creates an `iconURL` property by calling the `makeIconURL` function with the icon as an argument, generating a URL for a weather `icon` image.
+* Line 23: De-structured `icon` property of the weather object.
+* Line 24: De-structured `temp` property of the data object.
+* Line 25: De-structured `feels_like` property of the data object.
+* Line 26: De-structured `temp_min` property of the data object.
+* Line 27: De-structured `temp_max` property of the data object.
+* Line 28: De-structured `pressure` property of the data object.
+* Line 29: De-structured `humidity` property of the data object.
+* Line 30: De-structured `speed` property of the data object.
+* Line 31: De-structured `country` property of the data object.
+* Line 32: De-structured `name` property of the data object.
 
 ```javascript
 1 const API_KEY= 'c893dea4423c28da57542bf07b0961bb';
