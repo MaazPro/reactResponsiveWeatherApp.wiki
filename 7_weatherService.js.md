@@ -62,7 +62,6 @@
 1 const API_KEY= 'c893dea4423c28da57542bf07b0961bb';
 
 3 const makeIconURL = (iconId) => `https://openweathermap.org/img/wn/${iconId}@2x.png`;
-
 4 const getFormattedWeatherData = async (city, units = "metric") =>{
 5    const URL= `https://api.openweathermap.org/data/2.5/weather?q=${city}&APPID=c893dea4423c28da57542bf07b0961bb&units=${units}`;
 6    const data = await fetch(URL)
