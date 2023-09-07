@@ -1,4 +1,4 @@
-```javascript
+```css
 1 :root{
 2  --section-overlay: rgba(0, 0, 0,0.7);
 3  --background-overlay: rgba(0, 0, 0,0.2);
