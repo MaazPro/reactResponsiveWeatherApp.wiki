@@ -1,10 +1,12 @@
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 1: The variable `API_KEY` holds the unique API key used to access data from the third party API.
+* Line 3: This is a function that takes an `iconId` as an argument and returns a URL string for fetching a weather icon image. It likely constructs a URL based on the `iconId` provided.
+* Line 4-8: This is an asynchronous function that fetches weather data for a given `city` and `units`. Following is the step-by-step breakdown of this function:
+  - It takes two parameters: `city` (the city name for which weather data is requested) and `units` (the unit system for temperature, defaulting to "metric").
+  - It constructs a URL for the weather data API using the `city` and `units` parameters and an API key (`APPID`).
+  - It uses the `fetch` function to send a GET request to the constructed URL to fetch weather data.
+  - The first .then() converts the response to JSON format.
+  - The second .then() returns the JSON data.
+  - The function is marked as async, indicating it returns a promise, and it likely returns the fetched weather data.
 * Line :
 * Line :
 * Line :
