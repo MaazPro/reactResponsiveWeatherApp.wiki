@@ -42,34 +42,30 @@
 * Line 58: It adds 0.5rem (8 pixels) of padding to all sides of the input element, creating spacing between the text and the border.
 * Line 59: This rule sets the font size of the input text to 20 pixels.
 * Line 60: It adjusts the font weight of the input text to 200, which can make the text appear lighter compared to the default font weight.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 63:This is a selector targeting the input element when it is in focus within elements with the class name "section__inputs."
+* Line 64: This rule removes the default outline or border that browsers typically apply to focused elements.
+* Line 67: This is a selector targeting the `button` element when it is a direct child of elements with the class name "section__inputs."
+* Line 68: It adds 10 pixels of padding to the top and bottom and 50 pixels of padding to the left and right sides of the button element, defining its size.
+* Line 69: This attribute removes the border.
+* Line 70: It applies a border-radius of 0.4rem (4 pixels) to round the corners of the button, creating a slightly rounded appearance.
+* Line 71: This sets the font size of the button text to 20 pixels.
+* Line 72: It adjusts the font weight of the button text to 500, making it appear somewhat bold.
+* Line 73: This sets the background color of the button to white, giving it a white background.
+* Line 76: This is a selector targeting the `button` element when the mouse pointer is hovering over it within elements with the class name "section__inputs."
+* Line 77: It changes the mouse cursor to a pointer icon when hovering over the button, indicating that it's clickable.
+* Line 78: This rule changes the background color of the button to light gray when it is being hovered over. This is a visual feedback effect to indicate interactivity.
+* Line 81: This is a class selector targeting elements with the class name "icon."
+* Line 82: This property turns the "icon" element into a flex container, allowing for flexible layout options.
+* Line 83: It sets the flex container's direction to be column-based, arranging its children in a column layout (top to bottom).
+* Line 84: This rule centers the content horizontally within the "icon" element along the cross-axis (vertically).
+* Line 85: It centers the content vertically within the "icon" element along the main axis (horizontally).
+* Line 88: This is a selector targeting `h3` elements that are direct children of elements with the class name "icon."
+* Line 89: It sets the font size of these h3 elements to 15 pixels.
+* Line 90: This adjusts the font weight of the text within the `h3` elements to 200, making it appear somewhat lighter than normal.
+* Line 91: This rule transforms the text content to have its first character of each word capitalized. For example, "hello world" becomes "Hello World."
+* Line 94: This is a selector targeting h1 elements that are descendants (nested within) elements with the class name "mperature."
+* Line 95: It sets the font size of these `h1` elements to 60 pixels, making the text appear larger and more prominent.
+
 ```css
 1 :root{
 2  --section-overlay: rgba(0, 0, 0,0.7);
